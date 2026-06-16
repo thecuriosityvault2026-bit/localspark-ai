@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+.next/
+
+# environment
+.env.local
+.env.*.local
+!.env.local.example
+
+# database
+*.db
+*.db-wal
+*.db-shm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+*.pem
